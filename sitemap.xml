@@ -36,11 +36,6 @@
          <changefreq>daily</changefreq>
     </url>
     <url>
-         <loc>https://wbuckne2.github.io/wbuckne2_EGR304_F26.github.io/07-Hardware%20V2.0/BOM/</loc>
-         <lastmod>2026-12-08</lastmod>
-         <changefreq>daily</changefreq>
-    </url>
-    <url>
          <loc>https://wbuckne2.github.io/wbuckne2_EGR304_F26.github.io/07-Hardware%20V2.0/HardwareV2.0/</loc>
          <lastmod>2026-12-08</lastmod>
          <changefreq>daily</changefreq>
@@ -51,27 +46,7 @@
          <changefreq>daily</changefreq>
     </url>
     <url>
-         <loc>https://wbuckne2.github.io/wbuckne2_EGR304_F26.github.io/Appendix/</loc>
-         <lastmod>2026-12-08</lastmod>
-         <changefreq>daily</changefreq>
-    </url>
-    <url>
          <loc>https://wbuckne2.github.io/wbuckne2_EGR304_F26.github.io/Appendix/another-subfile/</loc>
-         <lastmod>2026-12-08</lastmod>
-         <changefreq>daily</changefreq>
-    </url>
-    <url>
-         <loc>https://wbuckne2.github.io/wbuckne2_EGR304_F26.github.io/Appendix/basic-markdown-examples/</loc>
-         <lastmod>2026-12-08</lastmod>
-         <changefreq>daily</changefreq>
-    </url>
-    <url>
-         <loc>https://wbuckne2.github.io/wbuckne2_EGR304_F26.github.io/Appendix/charts/</loc>
-         <lastmod>2026-12-08</lastmod>
-         <changefreq>daily</changefreq>
-    </url>
-    <url>
-         <loc>https://wbuckne2.github.io/wbuckne2_EGR304_F26.github.io/Appendix/esp-32-table/</loc>
          <lastmod>2026-12-08</lastmod>
          <changefreq>daily</changefreq>
     </url>
