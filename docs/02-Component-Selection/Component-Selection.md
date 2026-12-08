@@ -84,3 +84,18 @@ Both the MCP4911 and the PIC's onboard DAC are included in the final design to p
 **Choice:** Option 1: STMicroelectronics L7805CV 5 V Linear Voltage Regulator
 
 **Rationale:** Ultimately the decision to use this component came down to us having used it quite a bit for labs in class. I already have experience using the component, I know how to build a circuit with it, and haven't had any issues the multiple times that I have used it. 
+
+
+## Final Implementation 
+
+The following table summarizes the final major components selected for the speaker subsystem.
+
+| **Component** | **Selected Part** | **Purpose** |
+|---|---|---|
+| Microcontroller / Development Board | PIC18F57Q43 Curiosity Nano | Controls the speaker subsystem, handles communication, and generates the demonstrated audio signal using the onboard DAC. |
+| Digital-to-Analog Converter | MCP4911 | External 10-bit DAC included as an alternate audio source and backup to the PIC's onboard DAC. |
+| Operational Amplifier | MCP6004 | Processes and buffers the analog audio signal before the transistor output stage. |
+| NPN Power Transistor | BD139 | Provides additional output current for the positive portion of the speaker signal. |
+| PNP Power Transistor | BD140 | Provides additional output current for the negative portion of the speaker signal. |
+| Voltage Regulator | LM7805 | Converts the 9 V input supply into the regulated 5 V rail used by the subsystem. |
+| Speaker | 4 Ω Speaker | Converts the amplified electrical audio signal into audible speech, tones, and alerts. |

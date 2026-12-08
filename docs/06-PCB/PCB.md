@@ -16,6 +16,12 @@ PCB layout for the speaker subsystem.
 
 The PCB was designed to provide connections between the PIC18F57Q43 Curiosity Nano, DAC, amplifier circuitry, power supply, speaker output, and debugging components.
 
+## Assembly
+
+![PCB Layout](Before_Population.jpg)
+![PCB Layout](Side_View.jpg)
+![PCB Layout](Board_Back.jpg)
+
 ## Resources
 
 The main project files are available [here](Team105Thingymibob.zip).

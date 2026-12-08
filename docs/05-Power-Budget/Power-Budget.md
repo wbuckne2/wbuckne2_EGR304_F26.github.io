@@ -8,7 +8,7 @@ A power budget was created to determine the current requirements of the speaker 
 The estimated maximum current consumption of these components is approximately 416 mA. A 25% safety margin was added to account for variations in component current consumption and operating conditions, resulting in a design requirement of approximately 520 mA on the 5 V rail. This value was then compared with the 1 A capability of the LM7805 and the selected 9 V external power supply to verify that sufficient current capacity is available for the subsystem.
 
 
-![budget1](Power Budget.PNG){style width:"350" height:"300;"}
+![budget1](PowerBudget.PNG){style width:"350" height:"300;"}
 
 
 ## Conclusions
@@ -17,6 +17,15 @@ The completed power budget indicates that the speaker subsystem can operate from
 
 A 9 V external power supply capable of supplying at least 1 A was therefore selected to provide sufficient power to the regulator and subsystem. The BD139/BD140 Class-AB speaker output stage represents the largest portion of the estimated current consumption and will be an important area to verify during physical testing. The power budget demonstrates that the selected supply and regulator provide adequate current capacity, although regulator temperature and actual current consumption should be measured during subsystem verification to confirm the design estimates.
 
+## Final Implementation 
+The power budget was used to estimate the maximum current required by the speaker subsystem by adding the expected current draw of the Curiosity Nano, DAC, op-amp, speaker output stage, and other powered components. The estimated maximum current was approximately 416 mA. A 25% safety margin was then added to account for changes in operating conditions and component current draw, resulting in a required supply capacity of approximately 520 mA.
+
+Based on this estimate, the selected LM7805 regulator and external power supply provide sufficient current for the subsystem. The power budget also showed that the speaker output stage represents the largest portion of the expected power consumption. Overall, the calculations indicate that the 5 V power system has sufficient capacity to operate the speaker board while maintaining additional current margin.
+
+
+
+
 ## Resouces
 
 The power budget as a PDF download is available [*here*](PowerBudget.pdf), and a Microsoft Excel Sheet [*here*](PowerBudget.xlsx).
+
